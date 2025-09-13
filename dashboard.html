@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Finance Manager</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Dashboard</h1>
+    </header>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/add_expense">Add Expense</a>
+    </nav>
+    <main>
+        <section id="expenses">
+            <h2>Expenses</h2>
+            <ul id="expense-list"></ul>
+        </section>
+        <section id="budgets">
+            <h2>Budgets</h2>
+            <ul id="budget-list"></ul>
+        </section>
+        <section id="goals">
+            <h2>Goals</h2>
+            <ul id="goal-list"></ul>
+        </section>
+        <section id="alerts">
+            <h2>Alerts</h2>
+            <ul id="alert-list"></ul>
+        </section>
+        <section id="predictions">
+            <h2>Predicted Next Month Spending</h2>
+            <p id="prediction"></p>
+        </section>
+    </main>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

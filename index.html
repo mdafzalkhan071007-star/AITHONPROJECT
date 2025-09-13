@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Finance Manager</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Intelligent Personal Finance Manager for Students</h1>
+    </header>
+    <nav>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/add_expense">Add Expense</a>
+        <a href="/set_budget">Set Budget</a>
+        <a href="/set_goal">Set Goal</a>
+    </nav>
+    <main>
+        <p>Welcome to your AI-enhanced finance tool. Manage your expenses, set budgets, and achieve your financial goals!</p>
+    </main>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
